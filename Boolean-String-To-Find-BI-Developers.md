@@ -1,4 +1,4 @@
-##  **# Generic search string to find BI Developers Here’s an example search string that looks for resumes:**
+##  **# Generic search string to find BI Developers:**
 
 ### Here’s an example search string that looks for resumes:
 
