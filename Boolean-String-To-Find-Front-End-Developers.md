@@ -1,4 +1,4 @@
-Generic search string to find Front-End Developers:
+# Generic search string to find Front-End Developers:
 
 Here’s an example search string that looks for resumes:
 
